@@ -8,9 +8,9 @@ Python, TypeScript, React, Next.js, PostgreSQL, FastAPI, C#/.NET, LLM, RAG, onto
 
 **Selected work**
 
-- **Data and AI architecture**: for a public-sector energy organization, structured 22,702 source documents into an ontology of more than 20 classes and a knowledge graph of about 720,000 nodes and 1.4 million relationships, and embedded 913 technical documents for RAG Q&A on an on-premises LLM. The PoC passed all 54 data-integrity checks.
+- **Data and AI architecture**: for a public-sector energy organization, structured 22,702 source documents into an ontology of more than 20 classes and a knowledge graph of about 720,000 nodes and 1.4 million relationships, and embedded 913 technical documents for RAG Q&A on an on-premises LLM. When questions about counts went to the wrong tool, rewriting only the tool descriptions raised correct picks from 11 to 21 in 21 test runs. The PoC passed all 54 data-integrity checks.
 - **Analysis automation**: for a large consumer-goods company, built with my team a five-stage GC-MS pipeline with spectrum search over about 4.43 million records and 44 of 44 regulatory structure checks.
-- **LLM infrastructure and tools**: installing and testing open-weight models (122B, 35B and others) on a data-center GPU server (96 GB VRAM) and running the one that fits, LoRA fine-tuning of the 35B model at the test stage, and, with teammates, an MCP tool server (FastAPI, SQL, SPARQL; 118 tools, some for demos) that connects ELN, PLM, LIMS and other systems. In an A/B test that ran the same type of aggregation question 21 times, rewriting tool descriptions alone raised correct tool choices from 11 to 21.
+- **LLM infrastructure and tools**: installing and testing open-weight models (122B, 35B and others) on a data-center GPU server (96 GB VRAM) and running the one that fits, LoRA fine-tuning of the 35B model at the test stage, and, with teammates, an MCP tool server (FastAPI, SQL, SPARQL; 118 tools, some for demos) that connects ELN, PLM, LIMS and other systems.
 - **Agentic engineering**: designed the rule harness that lets people and AI coding agents (Claude Code, Codex) work in the same repositories, and ran eight sub-agents in parallel with automated browser checks.
 
 **JHJ desktop apps (personal projects)**
